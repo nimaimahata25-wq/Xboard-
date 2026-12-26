@@ -1,0 +1,30 @@
+{
+  "name": "Studio Whiteboard \u2022 Pro Video Recorder",
+  "short_name": "Xboard Studio",
+  "description": "Mobile & OTG Whiteboard with Face Cam, Timer, PDF/Slide/Doc Import & Social Video Recorder",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#12192a",
+  "categories": [
+    "education",
+    "productivity",
+    "video"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
